@@ -1,0 +1,9 @@
+marimo
+mysql-connector-python
+SQLAlchemy
+pandas
+python-dotenv
+PyMySQL
+tabulate
+rich
+prettytable
